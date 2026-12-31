@@ -40,7 +40,6 @@ The loop is a research and delivery model, not a claim that every project has re
 ## Writing & experiments
 
 - [Wall of Maybe](https://wallofmaybe.com/) — field notes, essays, books and the projects behind them.
-- [I Can Build Software Faster Than I Can Tell You If It’s Worth Building](https://medium.com/@scottzeitner/i-can-build-software-faster-than-i-can-tell-you-if-its-worth-building-01cd45e1440d) — deciding what deserves to be built.
 - [Medium](https://medium.com/@scottzeitner) — enterprise architecture, AI engineering and lessons from building RulePin.
 
 ## Explore the connected portfolio
