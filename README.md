@@ -10,17 +10,7 @@ My projects explore how to move from an idea to working software, preserve the d
 
 ## From an idea to evidence
 
-```mermaid
-flowchart LR
-    D["Discover<br/>Good Ideas"] --> S["Decide<br/>Opportunity & intent"]
-    S --> B["Build<br/>Foundry & SAED"]
-    B --> V["Verify<br/>Rules, architecture & evidence"]
-    V --> L["Learn<br/>Outcomes & next questions"]
-    L --> D
-    V -. "Record decisions" .-> C["Continuity Ledger"]
-    L -. "Capture learning" .-> C
-    C -. "Portfolio context" .-> S
-```
+![Operating model: Discover, Decide, Build, Verify, Learn; Continuity Ledger records verification and learning and feeds portfolio context back to decisions.](assets/operating-model.svg)
 
 The loop is a research and delivery model, not a claim that every project has reached production. [Explore the public portfolio and its decision history](https://continuity-ledger.zrack.chatgpt.site/).
 
