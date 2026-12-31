@@ -1,36 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
-<title id="title">From an idea to evidence</title><desc id="desc">Discover, Decide, Build, Verify and Learn form a continuous loop. Verification and learning feed Continuity Ledger, which returns portfolio context to decisions.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="746" viewBox="0 0 1200 746" role="img" aria-labelledby="title desc">
+<title id="title">Research-to-delivery architecture</title>
+<desc id="desc">A conceptual architecture of Scott Zeitner’s research and delivery process. Discover and decide through Good Ideas; build and evolve through Foundry and SAED; verify and release through review and validation. Cross-cutting architecture, business rules, agent authority, and security controls shape decisions. Continuity Ledger retains decisions, evidence and learning and feeds context back into discovery. Conceptual relationships, not a deployed integration topology.</desc>
 <defs>
-  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#c4a16e"/></marker>
-  <marker id="contextArrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#84b6bc"/></marker>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c1b24"/><stop offset="1" stop-color="#152831"/></linearGradient>
+ <linearGradient id="ledger" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#203e44"/><stop offset="1" stop-color="#172e36"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#9cc8cf" stroke-opacity=".035"/></pattern>
+ <marker id="deliver" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10z" fill="#e2bb7e"/></marker>
+ <marker id="feedback" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10z" fill="#84c4c6"/></marker>
 </defs>
-<rect x="1" y="1" width="898" height="328" rx="20" fill="#132229" stroke="#3c5156" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="744" rx="24" fill="url(#bg)" stroke="#344a53" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="742" rx="23" fill="url(#grid)"/>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
-<text x="32" y="40" font-size="15" font-weight="700" letter-spacing="2" fill="#c4a16e">FROM AN IDEA TO EVIDENCE</text>
-<path d="M792 96 V69 H108 V96" fill="none" stroke="#c4a16e" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="450" y="61" text-anchor="middle" font-size="12" fill="#dfc7a3">Next question</text>
-<g stroke="#c4a16e" stroke-width="2" fill="none" marker-end="url(#arrow)">
-<path d="M184 139 H203"/><path d="M355 139 H374"/><path d="M526 139 H545"/><path d="M697 139 H716"/>
+<text x="42" y="35" font-size="12.8" font-weight="700" fill="#e2bb7e" letter-spacing="2.4">WALL OF MAYBE  /  OPERATING MODEL</text>
+<text x="42" y="75" font-size="34" font-weight="710" fill="#f6f7f0">Research-to-delivery architecture</text>
+<text x="42" y="101" font-size="17.5" font-weight="450" fill="#b5c8ce">From questions and decisions to verifiable change, then back to better questions.</text>
+<g transform="translate(980 42)"><rect width="176" height="29" rx="14.5" fill="#223841" stroke="#45616c"/><text x="88" y="19" font-size="11.5" font-weight="700" fill="#cddfdf" text-anchor="middle" letter-spacing="1.7">CONCEPTUAL VIEW</text></g>
+<text x="58" y="128" font-size="12.5" font-weight="700" fill="#a7bdc4" letter-spacing="1.6">01  /  DELIVERY &amp; DECISION FLOW</text>
+<g>
+<rect x="58" y="139" width="338" height="197" rx="15" fill="#15272f" stroke="#39515b" stroke-width="1.4"/>
+<rect x="58" y="139" width="338" height="6" rx="3" fill="#e3b978"/>
+<g transform="translate(79 159)" stroke="#e3b978" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="12" cy="12" r="9"/><path d="M9 15l2-5 5-2-2 5z"/></g>
+<text x="120" y="176" font-size="14" font-weight="700" fill="#e3b978" letter-spacing="1.6">01 · DISCOVERY</text>
+<text x="79" y="211" font-size="26" font-weight="720" fill="#f0f5f4">Discover &amp; decide</text>
+<text x="79" y="236" font-size="15.8" font-weight="450" fill="#b6c8ce">Research, compare, prioritize</text>
+<text x="79" y="264" font-size="17" font-weight="650" fill="#eff6f4">Good Ideas + decision owner</text>
+<rect x="76" y="282" width="302" height="39" rx="7" fill="#0d1e25" stroke="#344a54"/>
+<text x="88" y="297" font-size="10.5" font-weight="730" fill="#e3b978" letter-spacing="1.2">OUTPUT</text>
+<text x="88" y="313" font-size="14.5" font-weight="520" fill="#e6edef">Selected opportunity &amp; scope</text>
 </g>
-<g fill="#23383e" stroke="#537075" stroke-width="1.5">
-<rect x="32" y="96" width="152" height="86" rx="12"/><rect x="203" y="96" width="152" height="86" rx="12"/><rect x="374" y="96" width="152" height="86" rx="12"/><rect x="545" y="96" width="152" height="86" rx="12"/><rect x="716" y="96" width="152" height="86" rx="12"/>
+<g>
+<rect x="431" y="139" width="338" height="197" rx="15" fill="#15272f" stroke="#39515b" stroke-width="1.4"/>
+<rect x="431" y="139" width="338" height="6" rx="3" fill="#92c9e4"/>
+<g transform="translate(452 159)" stroke="#92c9e4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 7l10-5 10 5-10 5zM2 7v10l10 5 10-5V7M12 12v10"/></g>
+<text x="493" y="176" font-size="14" font-weight="700" fill="#92c9e4" letter-spacing="1.6">02 · DELIVERY</text>
+<text x="452" y="211" font-size="26" font-weight="720" fill="#f0f5f4">Build &amp; evolve</text>
+<text x="452" y="236" font-size="15.8" font-weight="450" fill="#b6c8ce">Bounded implementation</text>
+<text x="452" y="264" font-size="17" font-weight="650" fill="#eff6f4">Project Foundry + SAED</text>
+<rect x="449" y="282" width="302" height="39" rx="7" fill="#0d1e25" stroke="#344a54"/>
+<text x="461" y="297" font-size="10.5" font-weight="730" fill="#92c9e4" letter-spacing="1.2">OUTPUT</text>
+<text x="461" y="313" font-size="14.5" font-weight="520" fill="#e6edef">Versioned change &amp; tests</text>
 </g>
-<g text-anchor="middle" fill="#f7f0df" font-size="20" font-weight="650">
-<text x="108" y="128">Discover</text><text x="279" y="128">Decide</text><text x="450" y="128">Build</text><text x="621" y="128">Verify</text><text x="792" y="128">Learn</text>
+<g>
+<rect x="804" y="139" width="338" height="197" rx="15" fill="#15272f" stroke="#39515b" stroke-width="1.4"/>
+<rect x="804" y="139" width="338" height="6" rx="3" fill="#9cd6ba"/>
+<g transform="translate(825 159)" stroke="#9cd6ba" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 2l9 4v7c0 5-4 8-9 10C7 21 3 18 3 13V6z"/><path d="M7 12l3 3 7-7"/></g>
+<text x="866" y="176" font-size="14" font-weight="700" fill="#9cd6ba" letter-spacing="1.6">03 · RELEASE</text>
+<text x="825" y="211" font-size="26" font-weight="720" fill="#f0f5f4">Verify &amp; release</text>
+<text x="825" y="236" font-size="15.8" font-weight="450" fill="#b6c8ce">Review results; decide next step</text>
+<text x="825" y="264" font-size="17" font-weight="650" fill="#eff6f4">Risk-proportional verification</text>
+<rect x="822" y="282" width="302" height="39" rx="7" fill="#0d1e25" stroke="#344a54"/>
+<text x="834" y="297" font-size="10.5" font-weight="730" fill="#9cd6ba" letter-spacing="1.2">OUTPUT</text>
+<text x="834" y="313" font-size="14.5" font-weight="520" fill="#e6edef">Release decision &amp; evidence</text>
 </g>
-<g text-anchor="middle" fill="#c7d6d5" font-size="13">
-<text x="108" y="152">Good Ideas</text>
-<text x="279" y="152">Opportunity &amp; intent</text>
-<text x="450" y="152">Foundry &amp; SAED</text>
-<text x="621" y="149">Rules, architecture</text><text x="621" y="166">&amp; evidence</text>
-<text x="792" y="149">Outcomes &amp;</text><text x="792" y="166">next questions</text>
+<g fill="none" stroke="#e2bb7e" stroke-width="2.6" marker-end="url(#deliver)"><path d="M399 238H426"/><path d="M772 238H799"/></g>
+<!-- Scope and evidence traceability rail -->
+<g fill="none" stroke="#83c4c6" stroke-width="1.7" stroke-dasharray="4 5"><path d="M227 336V359H973V336"/><path d="M600 336V359"/></g>
+<g fill="#86c3c6"><circle cx="227" cy="359" r="3.5"/><circle cx="600" cy="359" r="3.5"/><circle cx="973" cy="359" r="3.5"/></g>
+<!-- Cross-cutting controls -->
+<rect x="58" y="377" width="1084" height="144" rx="14" fill="#11242c" stroke="#537075" stroke-dasharray="5 4"/>
+<text x="76" y="399" font-size="13" font-weight="720" fill="#a7d2d2" letter-spacing="1.4">02  /  CROSS-CUTTING ASSURANCE</text>
+<text x="1124" y="399" font-size="11.5" font-weight="660" fill="#9eb9bf" text-anchor="end" letter-spacing="1.15">APPLIED AS RISK WARRANTS</text>
+<g><rect x="71" y="412" width="249" height="93" rx="10" fill="#192b32" stroke="#426168" stroke-width="1.1"/><g transform="translate(84 428)" fill="none" stroke="#8dcce6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="1" width="8" height="7" rx="1"/><rect x="16" y="1" width="8" height="7" rx="1"/><rect x="8" y="16" width="8" height="7" rx="1"/><path d="M5 8v4h15V8M12 12v4"/></g><text x="116" y="443" font-size="17.5" font-weight="690" fill="#edf5f2">C4 Architect</text><text x="84" y="471" font-size="14.5" font-weight="450" fill="#b7cbd1">Architecture impact</text><text x="84" y="489" font-size="14.5" font-weight="450" fill="#b7cbd1">Source-backed diagrams</text></g>
+<g><rect x="333" y="412" width="249" height="93" rx="10" fill="#192b32" stroke="#426168" stroke-width="1.1"/><g transform="translate(346 428)" fill="none" stroke="#e3b978" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h14v20H5zM9 8l2 2 4-4M9 15h6M9 18h6"/></g><text x="378" y="443" font-size="17.5" font-weight="690" fill="#edf5f2">RulePin Harness</text><text x="346" y="471" font-size="14.5" font-weight="450" fill="#b7cbd1">Approved rules</text><text x="346" y="489" font-size="14.5" font-weight="450" fill="#b7cbd1">Reproducible cases</text></g>
+<g><rect x="595" y="412" width="249" height="93" rx="10" fill="#192b32" stroke="#426168" stroke-width="1.1"/><g transform="translate(608 428)" fill="none" stroke="#b4b2ed" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="4"/><path d="M5 20v-3a7 7 0 0 1 10-6M15 18l3 3 6-7"/></g><text x="640" y="443" font-size="17.5" font-weight="690" fill="#edf5f2">Agent control plane</text><text x="608" y="471" font-size="14.5" font-weight="450" fill="#b7cbd1">Delegated authority</text><text x="608" y="489" font-size="14.5" font-weight="450" fill="#b7cbd1">Reviewable receipts</text></g>
+<g><rect x="857" y="412" width="249" height="93" rx="10" fill="#192b32" stroke="#426168" stroke-width="1.1"/><g transform="translate(870 428)" fill="none" stroke="#9cd6ba" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 4v7c0 5-4 8-9 10-5-2-9-5-9-10V6z"/><path d="M12 7v6M12 17v.1"/></g><text x="902" y="443" font-size="17.5" font-weight="690" fill="#edf5f2">Security Audit</text><text x="870" y="471" font-size="14.5" font-weight="450" fill="#b7cbd1">Risk findings</text><text x="870" y="489" font-size="14.5" font-weight="450" fill="#b7cbd1">Verification evidence</text></g>
+<g fill="none" stroke="#84c4c6" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#feedback)"><path d="M600 359V375"/><path d="M600 521V548"/></g>
+<!-- Learning and evidence plane -->
+<rect x="58" y="550" width="1084" height="137" rx="15" fill="url(#ledger)" stroke="#6ba0a5" stroke-width="1.6"/>
+<path d="M79 574h29v23H79zM79 579h29M84 587h6m5 0h8" fill="none" stroke="#a6d8d6" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="119" y="578" font-size="12.5" font-weight="700" fill="#a6d8d6" letter-spacing="1.4">03  /  PORTFOLIO EVIDENCE &amp; LEARNING</text>
+<text x="119" y="607" font-size="27" font-weight="720" fill="#f2f7f3">Continuity Ledger</text>
+<text x="80" y="633" font-size="16" font-weight="450" fill="#c4dadd">Retain the why, the evidence and what changed.</text>
+<g>
+<rect x="570" y="569" width="173" height="98" rx="9" fill="#142a31" stroke="#4d7077"/>
+<rect x="753" y="569" width="173" height="98" rx="9" fill="#142a31" stroke="#4d7077"/>
+<rect x="936" y="569" width="186" height="98" rx="9" fill="#142a31" stroke="#4d7077"/>
+<text x="583" y="593" font-size="12" font-weight="700" fill="#a8d7d8" letter-spacing="1.4">DECISIONS</text><text x="583" y="621" font-size="17" font-weight="650" fill="#eef5f2">Intent, scope</text><text x="583" y="642" font-size="15" font-weight="450" fill="#b9d1d4">and trade-offs</text>
+<text x="766" y="593" font-size="12" font-weight="700" fill="#a8d7d8" letter-spacing="1.4">EVIDENCE</text><text x="766" y="621" font-size="17" font-weight="650" fill="#eef5f2">Tests, releases</text><text x="766" y="642" font-size="15" font-weight="450" fill="#b9d1d4">and outcomes</text>
+<text x="949" y="593" font-size="12" font-weight="700" fill="#a8d7d8" letter-spacing="1.4">LEARNING</text><text x="949" y="621" font-size="17" font-weight="650" fill="#eef5f2">Reuse, gaps</text><text x="949" y="642" font-size="15" font-weight="450" fill="#b9d1d4">and next questions</text>
 </g>
-<g stroke="#84b6bc" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#contextArrow)">
-<path d="M621 182 V222 H566 V244"/><path d="M792 182 V223 H586 V244"/><path d="M312 270 H279 V185"/>
-</g>
-<g text-anchor="middle" fill="#b2d8da" font-size="12"><text x="584" y="205">Record decisions</text><text x="758" y="214">Capture learning</text><text x="226" y="241">Portfolio context</text></g>
-<rect x="312" y="244" width="276" height="60" rx="12" fill="#1d4247" stroke="#84b6bc" stroke-width="1.5"/>
-<text x="450" y="269" text-anchor="middle" font-weight="700" fill="#eff8f3" font-size="19">Continuity Ledger</text>
-<text x="450" y="290" text-anchor="middle" fill="#c9e2e1" font-size="13">Decisions · evidence · learning</text>
+<!-- Closed learning loop -->
+<path d="M58 618H25V237H53" fill="none" stroke="#84c4c6" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#feedback)"/>
+<rect x="78" y="652" width="343" height="20" rx="4" fill="#223d44"/>
+<text x="90" y="666" font-size="12.6" font-weight="700" fill="#a8dbd9" letter-spacing="0.25">FEEDBACK → Better-informed discovery</text>
+<line x1="42" y1="707" x2="77" y2="707" stroke="#e2bb7e" stroke-width="2.5" marker-end="url(#deliver)"/>
+<text x="89" y="711" font-size="13.5" font-weight="450" fill="#c6d6da">Delivery flow</text>
+<line x1="232" y1="707" x2="267" y2="707" stroke="#84c4c6" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#feedback)"/>
+<text x="280" y="711" font-size="13.5" font-weight="450" fill="#c6d6da">Evidence / feedback</text>
+<text x="1158" y="711" font-size="13.5" font-weight="700" fill="#e5bf86" text-anchor="end" letter-spacing="0.8">CLICK TO EXPLORE LIVE PORTFOLIO ↗</text>
+<text x="42" y="731" font-size="12.5" font-weight="450" fill="#a4bac1">Conceptual capability relationships; not a claim of automated integration or production deployment.</text>
 </g>
 </svg>
