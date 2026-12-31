@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
+<title id="title">From an idea to evidence</title><desc id="desc">Discover, Decide, Build, Verify and Learn form a continuous loop. Verification and learning feed Continuity Ledger, which returns portfolio context to decisions.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#c4a16e"/></marker>
+  <marker id="contextArrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#84b6bc"/></marker>
+</defs>
+<rect x="1" y="1" width="898" height="328" rx="20" fill="#132229" stroke="#3c5156" stroke-width="2"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
+<text x="32" y="40" font-size="15" font-weight="700" letter-spacing="2" fill="#c4a16e">FROM AN IDEA TO EVIDENCE</text>
+<path d="M792 96 V69 H108 V96" fill="none" stroke="#c4a16e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="450" y="61" text-anchor="middle" font-size="12" fill="#dfc7a3">Next question</text>
+<g stroke="#c4a16e" stroke-width="2" fill="none" marker-end="url(#arrow)">
+<path d="M184 139 H203"/><path d="M355 139 H374"/><path d="M526 139 H545"/><path d="M697 139 H716"/>
+</g>
+<g fill="#23383e" stroke="#537075" stroke-width="1.5">
+<rect x="32" y="96" width="152" height="86" rx="12"/><rect x="203" y="96" width="152" height="86" rx="12"/><rect x="374" y="96" width="152" height="86" rx="12"/><rect x="545" y="96" width="152" height="86" rx="12"/><rect x="716" y="96" width="152" height="86" rx="12"/>
+</g>
+<g text-anchor="middle" fill="#f7f0df" font-size="20" font-weight="650">
+<text x="108" y="128">Discover</text><text x="279" y="128">Decide</text><text x="450" y="128">Build</text><text x="621" y="128">Verify</text><text x="792" y="128">Learn</text>
+</g>
+<g text-anchor="middle" fill="#c7d6d5" font-size="13">
+<text x="108" y="152">Good Ideas</text>
+<text x="279" y="152">Opportunity &amp; intent</text>
+<text x="450" y="152">Foundry &amp; SAED</text>
+<text x="621" y="149">Rules, architecture</text><text x="621" y="166">&amp; evidence</text>
+<text x="792" y="149">Outcomes &amp;</text><text x="792" y="166">next questions</text>
+</g>
+<g stroke="#84b6bc" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#contextArrow)">
+<path d="M621 182 V222 H566 V244"/><path d="M792 182 V223 H586 V244"/><path d="M312 270 H279 V185"/>
+</g>
+<g text-anchor="middle" fill="#b2d8da" font-size="12"><text x="584" y="205">Record decisions</text><text x="758" y="214">Capture learning</text><text x="226" y="241">Portfolio context</text></g>
+<rect x="312" y="244" width="276" height="60" rx="12" fill="#1d4247" stroke="#84b6bc" stroke-width="1.5"/>
+<text x="450" y="269" text-anchor="middle" font-weight="700" fill="#eff8f3" font-size="19">Continuity Ledger</text>
+<text x="450" y="290" text-anchor="middle" fill="#c9e2e1" font-size="13">Decisions · evidence · learning</text>
+</g>
+</svg>
