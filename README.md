@@ -10,7 +10,9 @@ My projects explore how to move from an idea to working software, preserve the d
 
 ## From an idea to evidence
 
-![Operating model: Discover, Decide, Build, Verify, Learn; Continuity Ledger records verification and learning and feeds portfolio context back to decisions.](assets/operating-model.svg)
+[![Operating model: Discover, Decide, Build, Verify, Learn; Continuity Ledger records verification and learning and feeds portfolio context back to decisions.](assets/operating-model.svg)](https://continuity-ledger.zrack.chatgpt.site/?atlas=flywheel)
+
+[**Explore the interactive portfolio flywheel ↗**](https://continuity-ledger.zrack.chatgpt.site/?atlas=flywheel)
 
 The loop is a research and delivery model, not a claim that every project has reached production. [Explore the public portfolio and its decision history](https://continuity-ledger.zrack.chatgpt.site/).
 
