@@ -2,7 +2,7 @@
 
 **Enterprise architect · AI systems builder · Independent researcher**
 
-I’m interested in the decisions that connect business strategy to the software we build, particularly now that AI has made it much easier to build something before knowing whether it is worth building.
+I build and test systems that help teams decide what to build, govern AI-assisted delivery, and know whether the result works.
 
 My projects explore how to move from an idea to working software, preserve the decisions that shaped it, and gather evidence of what actually improved.
 
@@ -26,6 +26,12 @@ The loop is a research and delivery model, not a claim that every project has re
 | [Agent Delegation Control Plane](https://github.com/zrack/agent_delegation_control_plane) | Can a reviewer establish who authorized an agent action and whether its evidence supports closure? | [Technical alpha walkthrough](https://github.com/zrack/agent_delegation_control_plane#review-two-cases-after-reload) |
 | [Security Audit Skill](https://github.com/zrack/security-audit-skill) | Can security findings and their verification remain portable across coding tools and versions? | [Change review example](https://github.com/zrack/security-audit-skill/blob/main/docs/change-review.md) |
 | [GEX Terminal](https://github.com/zrack/gex-terminal) | How sensitive are market-structure conclusions to the assumptions behind them? | [Offline Market Wind Tunnel demo](https://github.com/zrack/gex-terminal#try-the-demo) |
+
+## Engineering field manual
+
+A working reference for repeatable engineering decisions. Start with the method that fits the problem, not the tool.
+
+[**Playbooks**](playbooks/README.md) · [**Prompt library**](prompts/README.md) · [**Architecture patterns**](patterns/README.md) · [**Reading shelf**](reading/README.md) · [**Experiments**](experiments/README.md)
 
 ## What I'm investigating
 
