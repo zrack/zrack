@@ -10,7 +10,7 @@ My projects explore how to move from an idea to working software, preserve the d
 
 ## From an idea to evidence
 
-[![Operating model: Discover, Decide, Build, Verify, Learn; Continuity Ledger records verification and learning and feeds portfolio context back to decisions.](assets/operating-model.svg)](https://continuity-ledger.zrack.chatgpt.site/?atlas=flywheel)
+[![Research-to-delivery architecture: Good Ideas feeds scoped decisions; Project Foundry and SAED guide delivery; verification informs releases. C4 Architect, RulePin, Agent Delegation Control Plane and Security Audit provide cross-cutting assurance. Continuity Ledger preserves decisions, evidence and learning, feeding context back into discovery.](assets/operating-model.svg)](https://continuity-ledger.zrack.chatgpt.site/?atlas=flywheel)
 
 [**Explore the interactive portfolio flywheel ↗**](https://continuity-ledger.zrack.chatgpt.site/?atlas=flywheel)
 
