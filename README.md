@@ -2,56 +2,51 @@
 
 **Enterprise architect · AI systems builder · Independent researcher**
 
-I build and test systems that help teams decide what to build, govern AI-assisted delivery, and know whether the result works.
+I build tools to help engineers check what changed when they put an AI agent to work. One question keeps turning up in my projects. If the agent can change both the application and the test, who keeps the original business rule?
 
-My projects explore how to move from an idea to working software, preserve the decisions that shaped it, and gather evidence of what actually improved.
+## Start here
 
-[Wall of Maybe](https://wallofmaybe.com/) · [Continuity Ledger](https://continuity-ledger.zrack.chatgpt.site/) · [Essays on Medium](https://medium.com/@scottzeitner)
+- **Review a change.** Ben gave up his seat. Ana reserved it. [What happens when Ben retries?](cases/reservations.md)
+- **Read an architecture diagram.** A pull request added ten arrows. [Which two represent only types?](cases/imports.md)
+- **Decide what to fund next.** Twelve simulated runs produced twelve correct answers. [Would you build a second adapter?](cases/handoff.md)
 
-## From an idea to evidence
+## Engineering field manual
 
-[![Research-to-delivery architecture: Good Ideas feeds scoped decisions; Project Foundry and SAED guide delivery; verification informs releases. C4 Architect, RulePin, Agent Delegation Control Plane and Security Audit provide cross-cutting assurance. Continuity Ledger preserves decisions, evidence and learning, feeding context back into discovery.](assets/operating-model.svg)](https://continuity-ledger.zrack.chatgpt.site/?atlas=flywheel)
+[Playbooks](playbooks/README.md) · [Prompt library](prompts/README.md) · [Architecture patterns](patterns/README.md) · [Reading shelf](reading/README.md) · [Experiments](experiments/README.md)
 
-[**Explore the interactive portfolio flywheel ↗**](https://continuity-ledger.zrack.chatgpt.site/?atlas=flywheel)
-
-The loop is a research and delivery model, not a claim that every project has reached production. [Explore the public portfolio and its decision history](https://continuity-ledger.zrack.chatgpt.site/).
+[Copy a template](templates/README.md) · [Browse the casebook](cases/README.md) · [Run the lab](lab/README.md) · [See what failed](experiments/failures.md)
 
 ## Selected engineering projects
 
 | Project | The question it addresses | Start here |
 |---|---|---|
-| [SAED](https://github.com/zrack/spec-anchored-evolutionary-development) | How can software evolve without quietly changing the approved intent? | [10-minute quickstart](https://github.com/zrack/spec-anchored-evolutionary-development/blob/main/docs/QUICKSTART.md) |
+| [SAED](https://github.com/zrack/spec-anchored-evolutionary-development) | How can software evolve without quietly changing the approved intent? | [1.4 candidate quickstart](https://github.com/zrack/spec-anchored-evolutionary-development/blob/main/docs/QUICKSTART.md) |
 | [C4 Architect](https://github.com/zrack/c4-architect-mcp) | How can architects and agents inspect a system without feeding an entire codebase into a prompt? | [Kafka and Oracle replay example](https://github.com/zrack/c4-architect-mcp#try-the-example) |
 | [RulePin Harness](https://github.com/zrack/rulepin-harness) | What if an agent changes both the application and the test, and the test still passes? | [Reservation-rule example](https://github.com/zrack/rulepin-harness/tree/main/examples/reservations) |
 | [Agent Delegation Control Plane](https://github.com/zrack/agent_delegation_control_plane) | Can a reviewer establish who authorized an agent action and whether its evidence supports closure? | [Technical alpha walkthrough](https://github.com/zrack/agent_delegation_control_plane#review-two-cases-after-reload) |
 | [Security Audit Skill](https://github.com/zrack/security-audit-skill) | Can security findings and their verification remain portable across coding tools and versions? | [Change review example](https://github.com/zrack/security-audit-skill/blob/main/docs/change-review.md) |
 | [GEX Terminal](https://github.com/zrack/gex-terminal) | How sensitive are market-structure conclusions to the assumptions behind them? | [Offline Market Wind Tunnel demo](https://github.com/zrack/gex-terminal#try-the-demo) |
 
-## Engineering field manual
+## Results worth a closer look
 
-A working reference for repeatable engineering decisions. Start with the method that fits the problem, not the tool.
+- **MinifyCLI** went from removing 71.4% of the bytes in a test log to removing 2.0%. [What was worth keeping?](experiments/failures.md#the-smaller-saving)
+- **Security Audit** produced four complete reports in a local pilot. [The operator found the same omission in all four.](experiments/failures.md#four-reviews)
+- **RulePin** compared four ways to check a refund. [What did the extra work buy?](experiments/README.md#refunds)
 
-[**Playbooks**](playbooks/README.md) · [**Prompt library**](prompts/README.md) · [**Architecture patterns**](patterns/README.md) · [**Reading shelf**](reading/README.md) · [**Experiments**](experiments/README.md)
+## How the projects fit together
 
-## What I'm investigating
+I use this map to follow an idea from the decision to build through implementation, review and release. A result can change which question I want to investigate next. The arrows show how I organize the work. Individual projects are at different stages.
 
-| Research track | Focus |
-|---|---|
-| **Agent authority** | Bounded autonomy, delegated permissions and independently reviewable evidence |
-| **Spec-driven delivery** | Evolving implementation without losing the agreed business rule |
-| **Architecture intelligence** | Source-backed diagrams, dependency analysis and change impact |
-| **Reproducible evidence** | Local capture, replay, provenance and verifiable handoffs, including [ReplayCase](https://github.com/zrack/replaycase) |
-| **Applied decision systems** | Making assumptions, uncertainty and observed outcomes visible in real applications |
+[![Research-to-delivery architecture: Good Ideas feeds scoped decisions; Project Foundry and SAED guide delivery; verification informs releases. C4 Architect, RulePin, Agent Delegation Control Plane and Security Audit provide cross-cutting assurance. Continuity Ledger preserves decisions, evidence and learning, feeding context back into discovery.](assets/operating-model.svg)](https://continuity-ledger.zrack.chatgpt.site/?atlas=flywheel)
 
-## Writing & experiments
+[Explore the interactive map](https://continuity-ledger.zrack.chatgpt.site/?atlas=flywheel) · [Follow the decisions in Continuity Ledger](https://continuity-ledger.zrack.chatgpt.site/)
 
-- [Wall of Maybe](https://wallofmaybe.com/) — field notes, essays, books and the projects behind them.
-- [Medium](https://medium.com/@scottzeitner) — enterprise architecture, AI engineering and lessons from building RulePin.
+## What I’m investigating
 
-## Explore the connected portfolio
+How much authority does an agent need to finish a task? When does a second team need its own integration? Which checks deserve to run on every change? What would convince someone outside the project that they could [reproduce an incident from a saved recording](https://github.com/zrack/replaycase)?
 
-[**Continuity Ledger →**](https://continuity-ledger.zrack.chatgpt.site/)
+## Writing and participation
 
-The repositories here describe individual projects. The public Ledger connects their decisions, shared capabilities, history and evidence, so you can see how one experiment informs the next.
+[Wall of Maybe](https://wallofmaybe.com/) collects my field notes, books and projects. On [Medium](https://medium.com/@scottzeitner) I write about architecture and what I learn while building these tools.
 
-I welcome technical feedback, reproducible examples and contributions through the public repositories.
+**Try a case on your own.** [Report a reproduction or a disagreement](CONTRIBUTING.md), including the first place our results differ. [Reuse terms](RIGHTS.md)

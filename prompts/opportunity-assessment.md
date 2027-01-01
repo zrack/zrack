@@ -39,3 +39,18 @@ A team proposes a new custom dashboard because a monthly export is slow. It alre
 ## Related practice
 
 [Decide whether to build](../playbooks/README.md#1-decide-whether-to-build) · [Public portfolio](https://continuity-ledger.zrack.chatgpt.site/)
+
+## Practice input
+
+A monthly export feels slow. We already own reporting software. No timings yet.
+
+<details>
+<summary>Check your answer</summary>
+
+**Example answer** — Measure queue time and analyst effort on three exports. Try the existing scheduler before funding another dashboard.
+
+**Reject** — Build the dashboard because it sounds easy.
+
+</details>
+
+[See the related example](../playbooks/README.md#1-decide-whether-to-build) · [Library](README.md) · [MIT terms](../RIGHTS.md)

@@ -4,6 +4,8 @@
 
 Use the smallest process that answers the decision. The checks below are starting points for a new project or a material change, not a universal approval workflow. Project-level specifications and security rules remain authoritative.
 
+[Eight more field guides](field-guides.md) · [Blank forms](../templates/README.md) · [Worked release hold](release.md)
+
 ## 1. Decide whether to build
 
 **Use when:** A new opportunity, tool or product idea needs a decision.
@@ -14,6 +16,8 @@ Use the smallest process that answers the decision. The checks below are startin
 4. Record the decision: explore, validate, build, defer or stop. Specify the next observation that could change it.
 
 **Done when:** Someone can explain why this work is worth doing before committing to a solution. Use the [opportunity assessment prompt](../prompts/opportunity-assessment.md).
+
+**Example.** A slow monthly export could be spending its time waiting for a scheduled job. Time the queue and the query separately before writing another dashboard. [Record the decision](../templates/decision.md).
 
 ## 2. Start a bounded change
 
@@ -27,6 +31,8 @@ Use the smallest process that answers the decision. The checks below are startin
 
 **Done when:** The exact change is reviewable against the approved intent. See the [SAED quickstart](https://github.com/zrack/spec-anchored-evolutionary-development/blob/main/docs/QUICKSTART.md) and [spec-to-change prompt](../prompts/spec-to-change.md).
 
+**Example.** A ticket would allow a refund larger than the outstanding balance. Keep the approved rule and [draft an amendment](../prompts/amendment.md) for the owner. The linked quickstart covers the 1.4 candidate. For a released reference use [v1.3.0](https://github.com/zrack/spec-anchored-evolutionary-development/tree/v1.3.0).
+
 ## 3. Review architecture and evidence
 
 **Use when:** A change affects a system boundary, dependency, risk or design assumption.
@@ -38,6 +44,8 @@ Use the smallest process that answers the decision. The checks below are startin
 5. Record each material finding, its evidence, consequence, recommendation and residual unknown.
 
 **Done when:** A reviewer can trace the architectural impact and understand which decisions still need an owner. Use [architecture review](../prompts/architecture-review.md) and [independent verification](../prompts/independent-verification.md). See the [source-backed C4 change report](https://github.com/zrack/c4-architect-mcp/blob/v0.2.0-alpha.12/docs/reviews/pr-16/PR-16.md).
+
+**Example.** [Ten new arrows](../cases/imports.md) include two type imports. Record them separately on the [review sheet](../templates/architecture.md).
 
 ## 4. Run an experiment and decide next
 
@@ -51,8 +59,18 @@ Use the smallest process that answers the decision. The checks below are startin
 
 **Done when:** Another person could reproduce the test or explain why it is not yet reproducible. Start with [experiment design](../prompts/experiment-design.md) and [published examples](../experiments/README.md).
 
+**Example.** Fix the synthetic ES price at 6,005, remove one expiration and compare the dominant strike. The [GEX demo](https://github.com/zrack/gex-terminal#try-the-demo) moves it from 6,000 to 6,050. Record the baseline and changed input on an [experiment sheet](../templates/experiment.md).
+
 ## 5. Make a release decision
 
-Compare the accepted change packet, exact revision, verification results, risk and recovery plan. Check whether a separate release authorization is required. Record build/test success, release evidence and real-use outcome as three distinct claims. Hold the release if the evidence or authority is missing; do not represent planning or a preview as a deployment.
+**Use when** a particular artifact is proposed for release.
 
-See [SAED's methodology](https://github.com/zrack/spec-anchored-evolutionary-development/blob/main/DEVELOPMENT_METHODOLOGY.md) and the [architecture patterns](../patterns/README.md).
+1. Match the candidate revision and artifact to the exact checks and approved scope.
+2. Classify missing, outdated and failed checks separately. Ask which behavior changed after the last test.
+3. Identify the person who can stop the rollout. Check the recovery rehearsal against the data the new version writes.
+4. Recommend release, hold or reject. Name who decides, what they need and the next review point.
+5. After a separately authorized release, record deployment evidence and check [real use](field-guides.md#check-adoption) separately.
+
+**Done when** another reviewer can explain what can ship, which evidence belongs to it and what would change the decision.
+
+[Worked hold](release.md) · [Release checklist](../templates/release.md) · [Release prompt](../prompts/release.md) · [SAED closeout](https://github.com/zrack/spec-anchored-evolutionary-development/blob/main/templates/closeout.md)

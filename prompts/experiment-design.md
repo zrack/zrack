@@ -34,3 +34,18 @@ A proposed agent check claims to reduce review time. A good design compares the 
 ## Related practice
 
 [Experiment playbook](../playbooks/README.md#4-run-an-experiment-and-decide-next) · [Published examples](../experiments/README.md)
+
+## Practice input
+
+A reviewer says a new tool saves time.
+
+<details>
+<summary>Check your answer</summary>
+
+**Example answer** — Counterbalance comparable tasks across reviewers. Record minutes, missed defects and unnecessary holds. Reject a faster workflow that increases missed critical cases.
+
+**Reject** — Compare the fastest assisted review to last month’s average.
+
+</details>
+
+[See the related example](../cases/handoff.md) · [Library](README.md) · [MIT terms](../RIGHTS.md)

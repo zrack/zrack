@@ -1,0 +1,10 @@
+seats da2210825ee31591431f167d988bf082f8352967
+original 5 / 5
+wrong-owner 2 expected {'status': 'NOT_OWNER', 'seats': {'A': 'Ana', 'B': None}} observed {'status': 'RELEASED', 'seats': {'A': None, 'B': None}}
+late-release 4 expected {'status': 'NOT_OWNER', 'seats': {'A': None, 'B': 'Ana'}} observed {'status': 'RELEASED', 'seats': {'A': None, 'B': None}}
+changed 3 / 5
+restored 5 / 5
+imports 3b657061e4ed2cec1ee47974a73d63bb7b169b91
+10 added edges. Type imports: R09 R10
+handoff 997d8803d6d2d48bfade370ad49afd963eba8ac2
+Earlier and later correct outcomes out of 12 [5, 12]

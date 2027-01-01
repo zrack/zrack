@@ -1,0 +1,43 @@
+name: Reproduction or first visit
+description: Share a matching result, a discrepancy, a setup problem or a wrong turn.
+title: "[Field manual] "
+body:
+  - type: markdown
+    attributes:
+      value: Use only public or fictional data. Leave out private logs, secrets, security reports and personal details.
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: What happened?
+      options:
+        - Matched
+        - Different result
+        - Partial or blocked
+        - First visit or navigation
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Page or case and revision
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Environment, inputs and steps
+      description: Include the command or path through the pages. Mention any help you needed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened and where did it first differ?
+    validations:
+      required: true

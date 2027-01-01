@@ -34,3 +34,18 @@ A pull request introduces an import of a shared type but no executable call. A g
 ## Related practice
 
 [C4 Architect PR #16 report](https://github.com/zrack/c4-architect-mcp/blob/v0.2.0-alpha.12/docs/reviews/pr-16/PR-16.md) · [Architecture playbook](../playbooks/README.md#3-review-architecture-and-evidence)
+
+## Practice input
+
+PR 16 adds ten imports, including two type imports.
+
+<details>
+<summary>Check your answer</summary>
+
+**Example answer** — R09 and R10 carry graph types. Check both entry points to the shared renderer before changing the component view.
+
+**Reject** — The system makes ten new network calls.
+
+</details>
+
+[See the related example](../cases/imports.md) · [Library](README.md) · [MIT terms](../RIGHTS.md)

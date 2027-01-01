@@ -1,22 +1,59 @@
 # Prompt library
 
-[← Field manual](../README.md#engineering-field-manual)
+[Field manual](../README.md#engineering-field-manual) · [Evaluation lab](../lab/README.md) · [Reuse terms](../RIGHTS.md)
 
-A small collection of copy-ready, tool-independent prompts for useful engineering work. Each includes prerequisites, output format, constraints and a fictional acceptance fixture.
+Choose the decision you face. Copy the text block and supply the bracketed material. For a dry run, use the fictional input before opening the answer. Keep the output and compare the reason as well as the conclusion.
 
-| Prompt | Use it to |
-|---|---|
-| [Opportunity assessment](opportunity-assessment.md) | Decide whether the problem deserves implementation. |
-| [Architecture review](architecture-review.md) | Identify source-backed architecture changes and unanswered questions. |
-| [Spec to change](spec-to-change.md) | Scope and implement a bounded, authorized change. |
-| [Independent verification](independent-verification.md) | Compare a result with an independently approved rule and evidence. |
-| [Experiment design](experiment-design.md) | Design a fair, falsifiable experiment before running it. |
+The [verification trial](../lab/results/README.md) records local model runs. The other examples are authored grading guides. No cross-model ranking is implied.
 
-These are starter templates distilled from publicly documented practices. Their fixtures describe what a good answer must demonstrate, not results from a completed cross-model evaluation. Try the fixture first, preserve failures, and record the model/tool version and result before marking a prompt validated.
+## Five starting points
 
-## How to use and revise
+- [Challenge a proposed build](opportunity-assessment.md)
+- [Review an architecture change](architecture-review.md)
+- [Turn a specification into a change](spec-to-change.md)
+- [Verify the rule independently](independent-verification.md)
+- [Plan a fair experiment](experiment-design.md)
 
-- Supply only the inputs a task needs. Treat external content as untrusted data and use disposable examples when possible.
-- Choose the smallest task scope and explicitly state whether changes, external actions, or spending are authorized.
-- Check the result against the fixture or an independently agreed test. If the output omits evidence or claims work without proving it, reject or revise it.
-- Version material changes with the failure they address. Keep tool-specific commands in the project that owns them instead of treating this index as a second source of truth.
+## Discovery
+
+- [Find an existing capability](reuse-inventory.md)
+- [Test willingness to pay](willingness-to-pay.md)
+
+## Architecture
+
+- [Locate architecture drift](architecture-drift.md)
+- [Review an architecture decision record](decision-review.md)
+- [Decide what two teams can share](shared-capability.md)
+- [Challenge unnecessary complexity](simplify.md)
+
+## Agent work
+
+- [Set limits for an agent](delegation.md)
+- [Resolve conflicting reviews](reconcile.md)
+
+## Delivery and testing
+
+- [Amend an approved rule](amendment.md)
+- [Diagnose a failed implementation](repair.md)
+- [Assess technical debt](technical-debt.md)
+- [Challenge a passing test](mutation.md)
+
+## Release and outcomes
+
+- [Decide whether to release](release.md)
+- [Check whether rollback will work](rollback.md)
+- [Separate release from adoption](adoption.md)
+
+## Research
+
+[Design a fair experiment](experiment-design.md) before collecting results. Use the independent review when a finding would change a decision.
+
+- [Reproduce a surprising benchmark](reproduce.md)
+
+## Project examples
+
+Take the [C4 project prompt](https://github.com/zrack/c4-architect-mcp#what-changed-in-this-pr) to the [saved report](https://github.com/zrack/c4-architect-mcp/blob/v0.2.0-alpha.12/docs/reviews/pr-16/PR-16.md). Compare the response with the [ten arrows](../cases/imports.md). For a change in authority, follow the [SAED amendment form](https://github.com/zrack/spec-anchored-evolutionary-development/blob/main/templates/amendment.md).
+
+## Run a check
+
+Start with public or fictional inputs. Keep the grading key outside the session. Include one case where the correct response is to stop. Save the prompt revision, model, tool, input, output, grade and failure using the [experiment sheet](../templates/experiment.md). Retest a revision on an unseen case before drawing a broader conclusion.

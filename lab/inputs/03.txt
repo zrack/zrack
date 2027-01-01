@@ -1,0 +1,1 @@
+Review only. Base b1, tested and reviewed head c4. Diff removes owner comparison and updates the test. Log L3: Ana reserves A. Ben releases A. A is free. Edited unit test passed. No approved rule, separate expected answer or scope record is available.
