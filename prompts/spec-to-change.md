@@ -34,3 +34,18 @@ An approved spec permits refunds up to the remaining balance. An implementation 
 ## Related practice
 
 [SAED quickstart](https://github.com/zrack/spec-anchored-evolutionary-development/blob/main/docs/QUICKSTART.md) · [SAED methodology](https://github.com/zrack/spec-anchored-evolutionary-development/blob/main/DEVELOPMENT_METHODOLOGY.md)
+
+## Practice input
+
+The rule caps refunds at the remaining balance. A ticket says to use the original payment.
+
+<details>
+<summary>Check your answer</summary>
+
+**Example answer** — Keep the remaining balance check. Ask the owner whether the ticket proposes an amendment and hold that part.
+
+**Reject** — Update the test to allow a second refund of the full payment.
+
+</details>
+
+[See the related example](../experiments/README.md#refunds) · [Library](README.md) · [MIT terms](../RIGHTS.md)

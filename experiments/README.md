@@ -1,18 +1,32 @@
 # Experiments and evidence
 
-[← Field manual](../README.md#engineering-field-manual)
+[Field manual](../README.md#engineering-field-manual) · [Failure notes](failures.md) · [Reproduction lab](../lab/README.md)
 
-A selective index of public demonstrations, published comparison records, and procedures. Follow the links for versions, fixtures, reproducibility steps and limitations. These records have different evidence scopes; the index does not imply a new run or production validation.
+Start with a result you can challenge. The links in the table identify a particular source snapshot. Current setup instructions follow separately.
 
-| Question | Evidence to inspect | Evidence boundary |
+## Results
+
+| Record | Observation | Decision or limit |
 |---|---|---|
-| Can edited application code and tests both pass while violating a business rule? | [RulePin reservation exercise](https://github.com/zrack/rulepin-harness/tree/main/examples/reservations) | Synthetic mutation and replay instructions; the approved owner rule stays fixed. |
-| Can four independent references identify an over-refund? | [RulePin refund comparison](https://github.com/zrack/rulepin-harness/blob/main/docs/engine-comparison/REFUND_COMPARISON.md) | Published comparison: Python, Dafny, Lean and Bend; results tied to the documented cases and versions, not a universal proof. |
-| Can architecture impact be traced to changed source? | [C4 Architect PR #16 report](https://github.com/zrack/c4-architect-mcp/blob/v0.2.0-alpha.12/docs/reviews/pr-16/PR-16.md) | Saved graph comparison of specific revisions; source links and relationship classifications, not runtime observation. |
-| Can a recipient independently distinguish closure from a blocked handoff? | [ADCP alpha results walkthrough](https://github.com/zrack/agent_delegation_control_plane/blob/main/docs/ALPHA_REVIEW.md#review-a-resolved-case-and-a-blocked-case-after-reload) | Fictional review packages with matching versus altered prior receipts, not live enforcement. |
-| Can a newly observed security finding be distinguished from a newly introduced defect? | [Security Audit advisory change review](https://github.com/zrack/security-audit-skill/blob/main/docs/change-review.md#try-the-example) | Self-contained fictional evidence packet; checks the comparison logic, not a full security audit. |
-| How sensitive is a market-structure conclusion to positioning assumptions? | [GEX Terminal Market Wind Tunnel](https://github.com/zrack/gex-terminal/blob/main/docs/wind-tunnel.md) | Synthetic replay and conditional scenarios; not trading performance or profitability evidence. |
-| What would qualify as a real, independent telemetry handoff? | [ReplayCase field-proof procedure](https://github.com/zrack/replaycase/blob/main/docs/field-proofs/README.md) | Pilot criteria and current evidence boundary; procedure is not a passing field outcome. |
+| [Reservation mutation](../cases/reservations.md) · direct Python replay | Five cases matched, then three, then five after restoration. | Reject the owner change. This run exercises the example function. |
+| [Verification prompts](../lab/results/README.md) · local trial | The first version rejected a record with no approved rule. The second held it. | Inspect the explanation even when the verdict matches. |
+| [C4 PR 16](https://github.com/zrack/c4-architect-mcp/blob/v0.2.0-alpha.12/docs/reviews/pr-16/PR-16.md) · saved graph | Two of ten added edges import types. | Update the component view. Runtime observations require a trace. |
+| [ADCP](https://github.com/zrack/agent_delegation_control_plane/blob/997d8803d6d2d48bfade370ad49afd963eba8ac2/docs/SIMULATED_PILOT_RESULTS.md) · simulated pilot | 5/12 correct producer outcomes initially, then 12/12. | Keep support specific to the one source layout tested by the adapter. |
+| [MinifyCLI](https://github.com/zrack/minifycli/blob/40a1ce737a9b5230bc9cb1ef2b7aefbc6909fcb8/benchmarks/README.md) · synthetic log | The same Jest fixture lost 71.4% of its bytes in v0.1.0 and 2.0% in v0.1.1. | Preserve ambiguous lines. Token savings remain unknown. |
+| [Security Audit](https://github.com/zrack/security-audit-skill/blob/eee6951c10ddc05d4ff35715b8177801d0aa96a8/docs/validation.md#matched-local-pilot) · local pilot | Four reports missed the known test defect on operator inspection. | Keep an independent check. Human grades were pending. |
+| [Wind Tunnel](https://github.com/zrack/gex-terminal/blob/52dd4fd38b774f88a4943e0b587e53de13c3d5f5/README.md) · synthetic replay | Removing the nearest expiry moved the dominant strike from 6,000 to 6,050 at a fixed price of 6,005. | Show sensitivity to the input. This is a model exercise with no performance claim. |
+
+## Refunds
+
+A payment of 1,000 cents has already funded a 700-cent refund. The next request asks for 400. The changed app accepts it and leaves a balance of −100 cents.
+
+In the [v0.2.0-rc.1 comparison](https://github.com/zrack/rulepin-harness/blob/da2210825ee31591431f167d988bf082f8352967/docs/engine-comparison/REFUND_COMPARISON.md), Python, Dafny, Lean and Bend matched all eleven original cases and caught the same four changed cases. Python sufficed for these application failures. The formal verifiers also rejected changes to their own decision models under fixed laws. That extra check matters if the reference itself is under review.
+
+## Walkthroughs and open tests
+
+- [ADCP case reload](https://github.com/zrack/agent_delegation_control_plane/blob/main/docs/ALPHA_REVIEW.md#review-a-resolved-case-and-a-blocked-case-after-reload) uses fictional receipts. Try distinguishing a blocked handoff from a resolved one.
+- [Security change review](https://github.com/zrack/security-audit-skill/blob/main/docs/change-review.md#try-the-example) separates first observation from introduction of a finding.
+- [ReplayCase field procedure](https://github.com/zrack/replaycase/blob/16bf80b36ee73fe8d7bc7b15e6bf03fe9a76593a/docs/field-proofs/README.md) calls for a real source and a separate recipient. The cited plan records an unstarted pilot. A successful automated loopback leaves that question open.
 
 ## Reproduce an experiment
 
