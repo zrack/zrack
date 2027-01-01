@@ -21,6 +21,8 @@ flowchart LR
 
 </details>
 
+[Compare your boundary decision](https://github.com/zrack/zrack/issues/2) · [Try the missing import case](01-missing-import.md)
+
 ## The decision
 
 Update the component view. Keep the service boundary unchanged on this evidence. A change to the shared renderer deserves checks through both callers. For a claim about runtime traffic, trace one request through each entry point and compare the destinations with the deployment configuration.

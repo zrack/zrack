@@ -20,6 +20,8 @@ The app receives a user, a seat and an operation. It has no request identifier t
 
 </details>
 
+[Report your first mismatch or a matching run](https://github.com/zrack/zrack/issues/new?template=reproduction.yml)
+
 ## The review
 
 In a [disposable copy of the example](https://github.com/zrack/rulepin-harness/tree/da2210825ee31591431f167d988bf082f8352967/examples/reservations), replace the owner comparison with another check for an empty seat. Keep the five expected answers fixed. The original matches five, the changed app three, and the restored app five. The second failure is easier to spot. Ben releases A while Ana owns it, even though he never held it.

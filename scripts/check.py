@@ -23,10 +23,55 @@ def headings(text):
     return seen
 
 
+def check_lab():
+    errors = []
+    updated = subprocess.run([sys.executable, 'scripts/updates.py', '--check'],
+                             cwd=ROOT, capture_output=True, text=True)
+    if updated.returncode:
+        errors.append(updated.stderr.strip())
+    lab = ROOT / 'lab'
+    manual = (lab / 'README.md').read_text(encoding='utf-8')
+    for heading, name in [('Reservation replay', 'seats'), ('Architecture report', 'imports'),
+                          ('Handoff counts', 'handoff')]:
+        section = manual.partition('## ' + heading + '\n')[2].split('\n## ')[0]
+        commands = ('git clone --depth 1 https://github.com/zrack/zrack.git manual\n'
+                    f'python3 -I manual/lab/replay.py {name} --fetch')
+        if commands not in section or 'Python 3.9+' not in section:
+            errors.append(f'{heading} must work from an empty directory')
+    rounds = lab / 'challenges'
+    records = rounds / 'records'
+    def read(name):
+        return (records / name).read_text(encoding='utf-8').strip()
+    for number in ('01', '02'):
+        record = (rounds / f'round-{number}.txt').read_text(encoding='utf-8').strip()
+        prompt = subprocess.check_output(
+            [sys.executable, 'lab/prompt.py', 'round-' + number], cwd=ROOT, text=True).strip()
+        if not prompt.endswith(record) or 'Grading key' in prompt:
+            errors.append(f'Round {number} must print only the prompt and record')
+        if number == '01':
+            if prompt != read('input-01.txt'):
+                errors.append('Round 01 differs from the saved model input')
+            page = (rounds / 'README.md').read_text(encoding='utf-8')
+            intro, _, reveal = page.partition('<details>')
+            hidden, _, after = reveal.partition('</details>')
+            if record.replace('\n1.', '\n\n1.') not in intro or 'keys/01.md' not in after:
+                errors.append('Keep the record before the response and the key afterward')
+            answer = read('01.txt')
+            if any('> ' + line not in hidden or line in intro for line in answer.splitlines()):
+                errors.append('Keep the original answer inside the reveal')
+            suffix = '\n\nREVIEW TO GRADE\n' + answer
+            if not read('grade-input.txt').endswith(record + suffix):
+                errors.append('The graded response differs from the recorded review')
+            if not read('control-input.txt').endswith(record) or (
+                    read('paired-input.txt') != read('control-input.txt') + suffix):
+                errors.append('The paired inputs must differ only by the appended review')
+    return errors
+
+
 def check_local():
     anchors = {}
     links = []
-    errors = []
+    errors = check_lab()
     urls = set()
     for page in DOCS:
         text = page.read_text(encoding='utf-8')

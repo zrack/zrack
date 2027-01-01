@@ -4,10 +4,14 @@
 
 Start with a result you can challenge. The links in the table identify a particular source snapshot. Current setup instructions follow separately.
 
+[Grade a review before reading the results](../lab/challenges/README.md) · [Active investigations](../lab/investigations.md) · [Report a result](../lab/challenges/report.md)
+
 ## Results
 
 | Record | Observation | Decision or limit |
 |---|---|---|
+| [Review grading](../lab/challenges/results/01.md) · local model comparison | Two matching grades concealed a disagreement about the expected state. | Compare the state against the rule before counting agreements. |
+| [C4 PR 9](../cases/01-missing-import.md) · local regression replay | All 60 old tests passed on a parser that failed the added case. | Check parse coverage before trusting missing edges. |
 | [Reservation mutation](../cases/reservations.md) · direct Python replay | Five cases matched, then three, then five after restoration. | Reject the owner change. This run exercises the example function. |
 | [Verification prompts](../lab/results/README.md) · local trial | The first version rejected a record with no approved rule. The second held it. | Inspect the explanation even when the verdict matches. |
 | [C4 PR 16](https://github.com/zrack/c4-architect-mcp/blob/v0.2.0-alpha.12/docs/reviews/pr-16/PR-16.md) · saved graph | Two of ten added edges import types. | Update the component view. Runtime observations require a trace. |

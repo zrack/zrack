@@ -1,0 +1,49 @@
+name: Compare review grades
+description: Record an independent judgment, a disagreement or a correction.
+title: "[Review round] "
+body:
+  - type: markdown
+    attributes:
+      value: Save your grade before opening other reports. Keep answers out of the title. Use fictional records only. Omit personal details and private information.
+  - type: input
+    id: round
+    attributes:
+      label: Round and manual revision
+    validations:
+      required: true
+  - type: dropdown
+    id: exposure
+    attributes:
+      label: Before saving your grades, what had you seen?
+      options:
+        - Only the exercise and proposed response
+        - A key, result or other grade
+        - Unsure or other
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Who reviewed the response and how?
+      description: Human, model and version, or assisted. Describe any help and whether a second reviewer graded separately.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Expected state, observed state and deciding step
+      description: Name the rule or missing evidence. Include your own decision.
+    validations:
+      required: true
+  - type: textarea
+    id: grades
+    attributes:
+      label: Verdict grade and explanation grade
+      description: Give each a match or miss and a reason. Include both sets of grades if paired. Preserve disagreements and identify the first difference.
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Did you use this on another change?
+      description: Optional. Distinguish a first trial from repeat use. Share only public evidence.

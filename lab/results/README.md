@@ -2,6 +2,8 @@
 
 [Lab](../README.md) · [Grading key](../grade.md) · [Current prompt](../../prompts/independent-verification.md)
 
+[Grade a new response first](../challenges/README.md) · [Compare independent results](../challenges/report.md)
+
 December 31, 2026 · Four fictional inputs per version · One local model
 
 With no approved rule, the first prompt produced a rejection. The reviewer inferred a violation from the absence of a record. The revision tells the reviewer to hold that case and ask for the missing authority. It also distinguishes packet IDs from code revisions.

@@ -1,0 +1,7 @@
+**Verdict:** REJECT
+**Base:** d11
+**Tested:** d12
+**Reviewed:** d12
+**Authority:** Rule H7
+**Observation:** Jo repeats request 2. RELEASED. Free.
+**Reason:** The change allows an earlier holder (Jo) to repeat their last successful release (releasing seat C) even after reassignment. This contradicts rule H7, which states only the current holder may release a seat. The expected state after Jo's repeat release should be that seat C is still free, but the observed state shows it was released again.
