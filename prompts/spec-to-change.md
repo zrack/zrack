@@ -35,6 +35,8 @@ An approved spec permits refunds up to the remaining balance. An implementation 
 
 [SAED quickstart](https://github.com/zrack/spec-anchored-evolutionary-development/blob/main/docs/QUICKSTART.md) · [SAED methodology](https://github.com/zrack/spec-anchored-evolutionary-development/blob/main/DEVELOPMENT_METHODOLOGY.md)
 
+[Read the saved short trial and limitations](../lab/results/practice.md#spec-to-change)
+
 ## Practice input
 
 The rule caps refunds at the remaining balance. A ticket says to use the original payment.

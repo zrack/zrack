@@ -4,7 +4,11 @@
 
 Choose the decision you face. Copy the text block and supply the bracketed material. For a dry run, use the fictional input before opening the answer. Keep the output and compare the reason as well as the conclusion.
 
-The [verification trial](../lab/results/README.md) records local model runs. The other examples are authored grading guides. No cross-model ranking is implied.
+**Use these prompts as review aids.** One local model recommended publishing a repair when the reviewer could only inspect and test it. Another response passed a change that released someone else’s seat. Keep the authority to act and the expected answers outside the model.
+
+[Read the short trials for all 21 prompts](../lab/results/practice.md) · [Compare two verification prompts](../lab/results/README.md) · [Try an independent reproduction](https://github.com/zrack/zrack/issues/2)
+
+The example answers are written grading guides. Each trial used one local model. Read its actual output alongside the example.
 
 ## Five starting points
 

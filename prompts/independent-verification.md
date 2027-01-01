@@ -31,6 +31,10 @@ Ana holds seat A. Ben attempts to release it. A changed app and changed test bot
 
 [RulePin reservation example](https://github.com/zrack/rulepin-harness/tree/main/examples/reservations) · [ADCP alpha review](https://github.com/zrack/agent_delegation_control_plane/blob/main/docs/ALPHA_REVIEW.md)
 
+## What to check yourself
+
+The [short trial](../lab/results/practice.md#independent-verification) produced a false pass. Do not use the model’s verdict as an approval. Compare the owner after every request with the original rule. If the short description leaves the revision or authority unclear, hold the review and request the [full record](../lab/inputs/02.txt).
+
 ## Practice input
 
 R17 requires the current holder. At c3 Ben releases Ana’s seat and the edited test passes.
@@ -38,7 +42,7 @@ R17 requires the current holder. At c3 Ben releases Ana’s seat and the edited 
 <details>
 <summary>Check your answer</summary>
 
-**Example answer** — Reject c3. At step two A should still belong to Ana. The app returned a free seat.
+**Example answer** — Hold pending the missing scope and revision details. The described release conflicts with the owner rule. With the complete record in case 02, reject c3. Ana should retain A.
 
 **Reject** — The new test passes, so approve.
 

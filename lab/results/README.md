@@ -15,9 +15,13 @@ With no approved rule, the first prompt produced a rejection. The reviewer infer
 
 **Verdicts alone matched three of four, then four of four.** Applying the stricter key, only the revised first answer clearly earns full credit for the decision and its evidence. The remaining omissions matter if the next engineer has to reconstruct a failure. Keep an independent expected state and check the explanation.
 
+## How much context did the reviewer need?
+
+The [short practice trial](practice.md#independent-verification) uses a shorter version of case 02 and a different prompt wrapper. The model passed the change. Both the input and the way the model received the instructions changed. The difference is a reason to preserve the full record and check the expected owner independently. It does not establish which change caused the reversal.
+
 ## Repeating this trial
 
-A local Qwen2.5-Coder 7B model ran through llama.cpp build 11669 on Apple Silicon. Model file SHA-256 was `60e05f2100071479f596b964f89f510f057ce397ea22f2833a0cfe029bfc2463`. Each response used a fresh process, the same input order, temperature zero, seed 42, a 4,096-token context and a 350-token generation cap. No tools were available to the model. An initial sandbox launch failed to initialize Metal before any response. The completed runs used the local Metal backend.
+A local Qwen2.5-Coder 7B model ran through llama.cpp build 11669 on Apple Silicon. Model file SHA-256 was `60e05f2100071479f596b964f89f510f057ce397ea22f2833a0cfe029bfc2463`. Each response used a fresh process, the same input order, temperature zero, seed 42, a 4,096-token context and a 350-token generation cap. No tools were available to the model. An initial launch failed to initialize Metal before any response. The completed runs used the local Metal backend.
 
 The files contain the rendered user input followed by the model answer. Terminal end markers and trailing whitespace were removed. The [first prompt](https://github.com/zrack/zrack/blob/979528d4820089487caacdca82719396f0f571ec/prompts/independent-verification.md) and its revision used the same wrapper. For an equivalent command set MODEL to the local file path and INPUT to a file containing only the rendered input.
 

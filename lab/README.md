@@ -42,3 +42,7 @@ Expect 5 and 12 correct outcomes across two sets of twelve. This recalculates to
 ## Prompt trial
 
 Use a fresh conversation for each input. From this repository run `python3 lab/prompt.py 01` and copy only its output. Repeat for 02 and 03. Reserve 04 for the last trial. Save each response before opening the [grading key](grade.md). [Read the local results](results/README.md) or [record your own](../templates/experiment.md).
+
+## Try another prompt
+
+From the repository root, run `python3 lab/practice.py delegation` or substitute the name of a [prompt file](../prompts/README.md) without the extension. This prints the short exercise without its answer. It makes no network or model call. Save the answer before consulting the [practice results](results/practice.md). [Tell me what happened](https://github.com/zrack/zrack/issues/2).

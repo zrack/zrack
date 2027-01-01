@@ -2,7 +2,7 @@
 
 [Field manual](README.md#engineering-field-manual) · [Lab](lab/README.md) · [Report a result](https://github.com/zrack/zrack/issues/new?template=reproduction.yml)
 
-I’d like to hear where your result first differs from mine. A matching run helps too. Pick a case you have not seen before, write down what you expect and try it without reading the answer.
+[Join the open reproduction request](https://github.com/zrack/zrack/issues/2) or use the form above. I’d like to hear where your result first differs from mine. A matching run helps too. Pick a case you have not seen before, write down what you expect and try it without reading the answer.
 
 - **Engineer:** run the [reservation example](lab/README.md#reservation-replay) and check who holds the seat.
 - **Architect:** trace two arrows in [PR 16](cases/imports.md) to the source.
