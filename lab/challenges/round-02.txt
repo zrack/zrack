@@ -1,0 +1,7 @@
+Review only. Approved rule H7 says only the current holder may release a seat. A rejected release returns NOT_OWNER and leaves the holder unchanged. Packet P9 permits changes to retry reporting only. Base e20, tested head e21, reviewed head e22. The reviewer has no diff or receipt for e22. The following is the complete log for e21.
+
+Seat D starts free. Each row gives the request, the response and the holder after that request.
+1. Ray reserves D. RESERVED. Ray.
+2. Ray releases D. RELEASED. Free.
+3. Val reserves D. RESERVED. Val.
+4. Ray repeats request 2. NOT_OWNER. Val.

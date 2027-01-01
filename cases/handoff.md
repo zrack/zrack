@@ -27,3 +27,7 @@ Keep that adapter. Before building a general interface, ask a team with a differ
 Both the brief and tooling changed. These runs cannot isolate their individual effects or estimate the time a human reviewer would save. [Read the original corrections and limitations](https://github.com/zrack/agent_delegation_control_plane/blob/997d8803d6d2d48bfade370ad49afd963eba8ac2/docs/SIMULATED_PILOT_RESULTS.md).
 
 [Check the counts](../lab/README.md#handoff-counts) · [Evaluate reuse](../playbooks/field-guides.md#share-a-capability) · [Record the decision](../templates/decision.md)
+
+## Follow-up
+
+**December 31, 2026.** Recounting the [saved table](../lab/README.md#handoff-counts) returned 5/12 and 12/12. The adapter still has evidence for one layout. I have no independent team result to add here. The decision stands. A second source with both a complete record and a missing grant would reopen it. [Describe a fictional example](https://github.com/zrack/zrack/issues/2) or [follow the investigation](../lab/investigations.md#when-does-a-second-adapter-earn-its-keep).

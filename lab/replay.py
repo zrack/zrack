@@ -1,9 +1,10 @@
-"""Check a pinned public example or report from a trusted local checkout."""
+"""Check a pinned public example or report from a local checkout or temporary fetch."""
 import argparse
 from hashlib import sha256
 import json
 import re
 import subprocess
+import tempfile
 
 sources = {
     'seats': ('da2210825ee31591431f167d988bf082f8352967', {
@@ -63,21 +64,50 @@ def handoff(report):
         raise SystemExit('Unexpected producer results')
 
 
+repositories = {
+    'seats': 'rulepin-harness',
+    'imports': 'c4-architect-mcp',
+    'handoff': 'agent_delegation_control_plane',
+}
+
+
+def fetch(case, folder):
+    """Fetch one recorded commit without checking out project files."""
+    url = 'https://github.com/zrack/' + repositories[case] + '.git'
+    git = ['git', '-C', folder]
+    subprocess.run(git + ['init', '--quiet'], check=True)
+    subprocess.run(git + ['fetch', '--quiet', '--depth=1', '--no-tags',
+                          url, sources[case][0]], check=True, timeout=120)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('case', choices=sources)
-    parser.add_argument('checkout')
+    parser.add_argument('checkout', nargs='?', help='Trusted local checkout')
+    parser.add_argument('--fetch', action='store_true',
+                        help='Read the pinned public revision in a temporary directory')
     args = parser.parse_args()
-    revision, files = sources[args.case]
+    if args.fetch == bool(args.checkout):
+        parser.error('Choose either a local checkout or --fetch.')
+    if args.fetch:
+        with tempfile.TemporaryDirectory() as folder:
+            fetch(args.case, folder)
+            replay(args.case, folder)
+    else:
+        replay(args.case, args.checkout)
+
+
+def replay(case, checkout):
+    revision, files = sources[case]
     inputs = []
     for path, digest in files.items():
         data = subprocess.check_output(
-            ['git', '-C', args.checkout, 'cat-file', 'blob', revision + ':' + path])
+            ['git', '-C', checkout, 'cat-file', 'blob', revision + ':' + path])
         if sha256(data).hexdigest() != digest:
             raise SystemExit('Source mismatch: ' + path)
         inputs.append(data.decode('utf-8'))
-    print(args.case, revision)
-    {'seats': seats, 'imports': imports, 'handoff': handoff}[args.case](*inputs)
+    print(case, revision)
+    {'seats': seats, 'imports': imports, 'handoff': handoff}[case](*inputs)
 
 
 if __name__ == '__main__':

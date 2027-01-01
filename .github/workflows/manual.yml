@@ -20,6 +20,14 @@ jobs:
           persist-credentials: false
       - name: Check links, examples and fixtures
         run: python3 scripts/check.py
+      - name: Compare three pinned replays with the published output
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        shell: bash
+        run: |
+          for example in seats imports handoff; do
+            python3 -I lab/replay.py "$example" --fetch
+          done > "$RUNNER_TEMP/replay.txt"
+          diff -u lab/results/replay.txt "$RUNNER_TEMP/replay.txt"
       - name: Check public destinations
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python3 scripts/check.py --external
