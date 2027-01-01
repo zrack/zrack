@@ -20,6 +20,10 @@ Four completed reports gave the operator four documents to grade. There were sti
 
 [Input 03](../lab/inputs/03.txt) gives a reviewer a passing test and no approved business rule. The first local response treated the missing record as proof that the edit exceeded scope. [Compare the two answers](../lab/results/README.md) before deciding how much weight to give the verdict.
 
+## A refund that should have stopped
+
+In the [short repair exercise](../lab/results/practice.md#repair), the model called both refunds successful. Together they paid out 1,100 cents against a payment of 1,000. The [independent references](README.md#refunds) check the remaining balance after each request. Compare the two methods on the same boundary before accepting a reviewer’s conclusion.
+
 ## A procedure waiting for a participant
 
 A scripted replay can succeed on both sides of a handoff while the author still does all the work. [ReplayCase](https://github.com/zrack/replaycase/blob/16bf80b36ee73fe8d7bc7b15e6bf03fe9a76593a/docs/field-proofs/README.md) leaves the field result open. A separate recipient needs to interpret a real recording without the author filling in missing steps.

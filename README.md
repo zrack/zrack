@@ -29,6 +29,8 @@ I build tools to help engineers check what changed when they put an AI agent to 
 
 ## Results worth a closer look
 
+In a local trial, a model told a reviewer to publish a repair. The reviewer had permission to inspect the patch and run tests. [See what happened across 21 prompts](lab/results/practice.md).
+
 - **MinifyCLI** went from removing 71.4% of the bytes in a test log to removing 2.0%. [What was worth keeping?](experiments/failures.md#the-smaller-saving)
 - **Security Audit** produced four complete reports in a local pilot. [The operator found the same omission in all four.](experiments/failures.md#four-reviews)
 - **RulePin** compared four ways to check a refund. [What did the extra work buy?](experiments/README.md#refunds)
@@ -49,4 +51,4 @@ How much authority does an agent need to finish a task? When does a second team 
 
 [Wall of Maybe](https://wallofmaybe.com/) collects my field notes, books and projects. On [Medium](https://medium.com/@scottzeitner) I write about architecture and what I learn while building these tools.
 
-**Try a case on your own.** [Report a reproduction or a disagreement](CONTRIBUTING.md), including the first place our results differ. [Reuse terms](RIGHTS.md)
+**[Try a case on your own.](https://github.com/zrack/zrack/issues/2)** [Report a reproduction or a disagreement](CONTRIBUTING.md), including the first place our results differ. [Reuse terms](RIGHTS.md)

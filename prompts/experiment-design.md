@@ -35,6 +35,8 @@ A proposed agent check claims to reduce review time. A good design compares the 
 
 [Experiment playbook](../playbooks/README.md#4-run-an-experiment-and-decide-next) · [Published examples](../experiments/README.md)
 
+[Read the saved short trial and limitations](../lab/results/practice.md#experiment-design)
+
 ## Practice input
 
 A reviewer says a new tool saves time.

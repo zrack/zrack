@@ -40,6 +40,8 @@ A team proposes a new custom dashboard because a monthly export is slow. It alre
 
 [Decide whether to build](../playbooks/README.md#1-decide-whether-to-build) · [Public portfolio](https://continuity-ledger.zrack.chatgpt.site/)
 
+[Read the saved short trial and limitations](../lab/results/practice.md#opportunity-assessment)
+
 ## Practice input
 
 A monthly export feels slow. We already own reporting software. No timings yet.

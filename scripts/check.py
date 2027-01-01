@@ -1,5 +1,6 @@
 """Check the Markdown conventions used by this field manual with Python 3.9+."""
 import argparse
+import json
 from pathlib import Path
 import re
 import subprocess
@@ -55,6 +56,21 @@ def check_local():
         for marker in (chr(96) * 3 + 'text', '## Practice input', '**Example answer**', '**Reject**'):
             if marker not in prompt.read_text():
                 errors.append(f'{prompt.name}: missing {marker}')
+    trials = json.loads((ROOT / 'lab/results/practice.json').read_text(encoding='utf-8'))
+    names = [row['prompt'] for row in trials]
+    if len(names) != len(set(names)):
+        errors.append('Duplicate practice record')
+    for row in trials:
+        name = row['prompt']
+        if name not in {p.stem for p in prompts}:
+            errors.append(f'Unknown practice record: {name}')
+            continue
+        rendered = subprocess.check_output(
+            [sys.executable, 'lab/practice.py', name], cwd=ROOT, text=True).strip()
+        if rendered != row['attempts'][-1]['user_input']:
+            errors.append(f'{name}: prompt differs from the latest saved trial. Keep historical inputs intact.')
+        if not row['review'] or not all(run['response'] for run in row['attempts']):
+            errors.append(f'{name}: missing review or response')
     for case in ('01', '02', '03', '04'):
         rendered = subprocess.check_output(
             [sys.executable, 'lab/prompt.py', case], cwd=ROOT, text=True).strip()
